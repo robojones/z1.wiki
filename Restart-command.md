@@ -1,5 +1,5 @@
 The restart command allows you to restart Node.js apps that have been [started](start-command) with z1.
-z1 restart is seamless. No requests will be rejected.
+The restart is seamless. No requests will be rejected.
 
 ### Usage
 
