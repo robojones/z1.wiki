@@ -6,7 +6,7 @@ The stop command allows you to stop Node.js applications that have been [started
 stop [options] [appName]
 ```
 
-- __appName__ - name of your app
+- __appName__ _(optional)_ - name of your app
 
 __Tip:__
 If you do not know the appName you can simply `cd` to the directory and use the command without an `appName`.
