@@ -1,4 +1,4 @@
-### CLI
+[CLI](cli)
 - [start](start-command)
 - [restart](restart-command)
 - [restart-all](restart-all-command)
