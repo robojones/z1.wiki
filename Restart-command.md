@@ -4,7 +4,7 @@ The restart is seamless. No requests will be rejected.
 ### Usage
 
 ```
-restart [options] [appName]
+z1 restart [options] [appName]
 ```
 
 - __appName__ _(optional)_ - name of your app
