@@ -3,7 +3,7 @@ The restart-all command allows you to restart all running Node.js apps that have
 ### Usage
 
 ```
-restart-all [options]
+z1 restart-all [options]
 ```
 
 __Tip:__
