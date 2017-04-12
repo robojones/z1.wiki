@@ -9,3 +9,7 @@
 - [exit](exit-command)
 - [resurrect](resurrect-command)
 - [install and uninstall](install-and-uninstall-command)
+[API](api)
+- [start](api#sz1tart)
+- [restart](api#z1restart)
+- [restartAll](api#z1restartAll)
