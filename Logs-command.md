@@ -3,7 +3,7 @@ The logs command outputs the stdout and stderr of a Node.js app that you started
 ### Usage
 
 ```
-logs [options] [appName]
+z1 logs [options] [appName]
 ```
 
 - __appName__ _(optional)_ - name of your app
