@@ -3,7 +3,7 @@ The resurrect command allows you to start all apps that were running before the 
 ### Usage
 
 ```
-resurrect [options]
+z1 resurrect [options]
 ```
 
 ### Example
