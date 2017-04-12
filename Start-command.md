@@ -3,7 +3,7 @@ The start command allows you to start a Node.js application.
 ### Usage
 
 ```
-start [options] [dir] [-- [arguments]]
+z1 start [options] [dir] [-- [arguments]]
 ```
 
 - __dir__ _(optional)_ - Directory where your app is located
