@@ -3,8 +3,8 @@ The install and uninstall commands allow you to install additional features.
 ### Usage
 
 ```
-install [options] <feature>
-uninstall <feature>
+z1 install [options] <feature>
+z1 uninstall <feature>
 ```
 
 ### Options
