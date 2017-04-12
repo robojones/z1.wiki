@@ -3,7 +3,7 @@ The exit command allows you to kill the z1 daemon and all running apps.
 ### Usage
 
 ```
-exit [options]
+z1 exit [options]
 ```
 
 ### Example
