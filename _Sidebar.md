@@ -13,4 +13,5 @@
 [API](api)
 - [start](api#z1startdir-args-opt-env)
 - [restart](api#z1restartapp-opt)
-- [restartAll](api#z1restartAllopt)
+- [restartAll](api#z1restartallopt)
+- [stop](api#z1stopapp-opt)
