@@ -1,3 +1,5 @@
+## CLI
+
 ### Control apps
 
 - [start](start-command)
