@@ -3,7 +3,7 @@ The list command outputs a list of all Node.js apps that you started with z1.
 ### Usage
 
 ```
-list [options]
+z1 list [options]
 ```
 
 ### Options
