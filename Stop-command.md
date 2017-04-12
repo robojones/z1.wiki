@@ -3,7 +3,7 @@ The stop command allows you to stop Node.js applications that have been [started
 ### Usage
 
 ```
-stop [options] [appName]
+z1 stop [options] [appName]
 ```
 
 - __appName__ _(optional)_ - name of your app
