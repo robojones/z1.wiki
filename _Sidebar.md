@@ -11,6 +11,6 @@
 - [install and uninstall](install-and-uninstall-command)
 
 [API](api)
-- [start](api#sz1tart)
-- [restart](api#z1restart)
-- [restartAll](api#z1restartAll)
+- [start](api#z1startdir-args-opt-env)
+- [restart](api#z1restartapp-opt)
+- [restartAll](api#z1restartAllopt)
