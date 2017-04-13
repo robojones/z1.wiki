@@ -15,3 +15,7 @@
 - [restart](api#z1restartapp-opt)
 - [restartAll](api#z1restartallopt)
 - [stop](api#z1stopapp-opt)
+- [list](api#z1list)
+- [info](api#z1infoapp)
+- [exit](api#z1exit)
+- [resurrect](api#z1resurrect)
