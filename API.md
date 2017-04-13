@@ -36,3 +36,44 @@ See [restart-all command](restart-all-command)
 - __opt__ _&lt;Object&gt;_ - Same options as in the stop command
 
 See: [stop command](stop-command)
+
+### z1.list()
+
+__Returns__ an _&lt;Promise&gt;_ that resolves to an object.
+
+The object contains two properties:
+
+- __isResurrectable__ _&lt;Boolean&gt;_ - If this is true you can use [z1.resurrect](#z1resurrect)
+- __stats__ _&lt;Object&gt;_ - An object containing information about all running apps.
+
+#### Example
+
+```javascript
+const z1 = require('z1')
+z1.list().then(data => {
+  if(data.isResurrectable) {
+    console.log('you can use resurrect')
+  }
+
+  // get all appNames
+  const appNames = Object.keys(data.stats)
+  // log all apps
+  console.log(appNames.join())
+})
+```
+
+See: [list command](list-command)
+
+### z1.info(app)
+
+- __app__ _&lt;String&gt;_ - Name of the app you want to stop
+
+See: [info command](info-command)
+
+### z1.exit()
+
+See: [exit command](exit-command)
+
+### z1.resurrect()
+
+See: [resurrect command](resurrect-command)
